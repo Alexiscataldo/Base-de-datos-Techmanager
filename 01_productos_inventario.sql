@@ -1,3 +1,7 @@
+-- Autor: Valentin Zunino
+-- PostgreSQL | TechManager | Categorias, marcas y productos
+-- Ejecutar conectado a la base de datos techmanager_db.
+
 CREATE TABLE IF NOT EXISTS categorias (
     id BIGSERIAL PRIMARY KEY,
     nombre VARCHAR(100) NOT NULL UNIQUE,
